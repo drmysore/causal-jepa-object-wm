@@ -1,0 +1,33 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "causal-jepa-object-wm"
+version = "0.1.0"
+description = "Causal-JEPA (C-JEPA): Object-Centric World Models with Object-Level Latent Interventions, Counterfactual Collision Reasoning, and Token-Efficient MPC"
+readme = "README.md"
+license = { file = "LICENSE" }
+authors = [{ name = "drmysore" }]
+requires-python = ">=3.10"
+dependencies = [
+    "torch>=2.1",
+    "numpy>=1.24",
+    "matplotlib>=3.8",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0",
+]
+
+[project.urls]
+Homepage = "https://github.com/drmysore/causal-jepa-object-wm"
+Repository = "https://github.com/drmysore/causal-jepa-object-wm"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
